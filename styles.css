@@ -1,0 +1,43 @@
+body
+{
+    margin: 30px;
+    color: #2b2839;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 15px;
+}
+
+.author
+{
+    width: 150px;
+}
+
+.cardy
+{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 420px;
+    margin: 0 auto;
+    border-bottom: 5px solid rgb(136, 207, 167);
+    background-color: rgb(219, 239, 239);
+}
+
+
+
+.blue
+{
+    border-style: dotted;
+    border-color: rgb(126, 178, 237);
+    border-width: 1px;
+}
+
+.tumi
+{
+    text-align: center;
+}
+
+.textblock
+{
+    margin-top: 15px;
+}
+
